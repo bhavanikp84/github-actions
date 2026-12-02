@@ -22,6 +22,15 @@ jobs:
       with:
         azcliversion: latest
         inlineScript: |
-          az account show
-          # You can write your Azure CLI inline scripts here.
-          az group create -n rg-githubactions -l westeurope
+          az account show          
+          
+    - name: PyInstaller Linux amd64
+      id: amd64
+      uses: action-python/pyinstaller-py3.8@amd64
+      with:
+        path: .
+        
+    - name: run python script
+      run: |
+        python3 --version
+        python3 app.py
