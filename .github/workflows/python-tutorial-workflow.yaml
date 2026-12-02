@@ -1,0 +1,21 @@
+name: Python scripts workflow with Azure
+
+on: 
+  workflow_dispatch:
+
+jobs:  
+  run_python_script:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: checkout_source
+        uses: actions/checkout@v7
+        
+      - name: shell script
+        run: |
+          echo $pwd
+          ls -ltra
+          python3 --version
+          
+      - name: exec python
+        run: |
+          python3 app.py
