@@ -1,0 +1,1 @@
+[![Run Azure CLI Login with OpenID Connect](https://github.com/bhavanikp84/github-actions/actions/workflows/azure-oidc-authentication.yml/badge.svg)](https://github.com/bhavanikp84/github-actions/actions/workflows/azure-oidc-authentication.yml)
