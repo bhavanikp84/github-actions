@@ -12,7 +12,7 @@ jobs:
         
       - name: shell script
         run: |
-          echo $pwd
+          echo $PWD
           ls -ltra
           python3 --version
           
